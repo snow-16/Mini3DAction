@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.snow-16.swiss_army_code": {
+      "version": "https://github.com/snow-16/SwissArmyCode.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "50f621688d5bec3b1bc189ea19a9a044ae6b3eec"
+    },
     "com.unity.ai.navigation": {
       "version": "2.0.10",
       "depth": 0,
